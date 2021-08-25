@@ -1,0 +1,15 @@
+Welcome to the How-to-take-Your-Josh-Gibson-MD-Scholarship-Essay-to-the-Next-Level- wiki!
+Are you applying for a scholarship? If yes, then it’s obvious that you need to take good care of the scholarship essay. And to do that, it is essential to reflect on yourself and think of all that you have achieved in your life.
+For some people writing this essay can be challenging. And for others, it can be the most interesting part. Do you want to make your Josh Gibson MD Scholarship essay stellar? If yes, the following pointers will help you:
+1.	Plan ahead 
+Don’t write the scholarship at the last minute. That way, your essay quality will suffer. So, you need to plan for the essay. Hence, take a calendar and create small deadlines for yourself based on the essay requirements and the scholarships you wish to apply for. Allow yourself ample time for proofreading and brainstorming. 
+2.	Adhere to the instructions and answer promptly
+It might appear like one of the more apparent scholarship essay guidelines, but several candidates commit their initial error even before they have started. It is by not reading the directions. If you surpass the word count it can affect your essay and will highlight that you didn’t prepare well for it. You should double-check to ensure that you respond correctly to every part with a prompt. Also, follow the correct essay format. 
+3.	Select a topic that interests you
+The topic can impact the way your essay shapes out. Hence, if you select a topic that doesn’t interest you, it won’t interest the reader as well. You must select a topic about which you are passionate and can feel interested to write. That way you can make the essay meaningful for others. 
+4.	Have a strong introduction
+It’s the introduction that attracts the reader to the essay and makes them keep reading the same. Hence, you should work towards creating a strong introduction. Rather than using a general review, try and grab the reader’s interest by using a compelling first line. 
+5.	Maintain a good structure
+Once you have worked out the introduction, it is necessary that the reader is able to read through the essay seamlessly and doesn’t find it complicated. Having a basic outline is one of the best ways to ensure that it happens. If you want to create an outline, you should get your thoughts organized. You should write down all the points that you wish to add to the essay. And after this, you can organize your thoughts in multiple sections, like the introduction, the body, and the conclusion. 
+Last but not least, make sure that the tone of your scholarship essay is positive and inspirational. You need to take care of the essay tone and perspective. Also, it is essential to know that nobody feels good to read a self-pitying and depressing story. Hence, even if you choose to write about the sad or challenging aspects of your life, you should try and keep it inspirational and positive. Instead, of mentioning how an event negatively affected you, try and focus on how you overcame the obstacle and learned from it. If you keep these aspects in mind it will help you to get a scholarship. 
+
